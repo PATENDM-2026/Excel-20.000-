@@ -1,2 +1,3 @@
-# Excel-20.000-
-Investeerder 
+AI.technology
+Innovation.AI
+Genius.AI 
